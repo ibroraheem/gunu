@@ -1,0 +1,64 @@
+.section {
+    padding: var(--spacing-xl) 2rem;
+    background-color: var(--surface);
+}
+
+.section:nth-child(even) {
+    background-color: var(--background);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.heading {
+    font-family: var(--font-heading);
+    color: var(--primary);
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-body);
+}
+
+.highlight {
+    margin-top: 2rem;
+    padding: 1rem;
+    border: 1px solid var(--primary);
+    display: inline-block;
+    border-radius: var(--radius-md);
+}
+
+.label {
+    display: block;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-heading);
+    margin-bottom: 0.5rem;
+}
+
+.value {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.mapPlaceholder {
+    width: 100%;
+    height: 400px;
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+    border-radius: var(--radius-md);
+    color: #757575;
+    font-weight: 500;
+}
